@@ -263,5 +263,5 @@ Membuat kalkulator estimasi emas.
 
 ## Rules
 
-- Mock API terlebih dahulu, nanti akan saya kirimkan API Docs untuk integrasi
+- Mock API terlebih dahulu, referensi `docs/api/api-spec.md`
 - Jangan ngide buat suatu fitur yang tidak saya perintahkan
